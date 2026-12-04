@@ -12,8 +12,8 @@ Academic Year: 2026–27
 👥 Project Team
 
 No.| Name| Enrollment No.| Batch / Section| Role
-1| Arpit Minz| S26CSEU1828| 53| Team Lead
-2| Ayush Kumar| S26CSEU1838| 53| Team Member
+1| Arpit Minz| S26CSEU1828| 52| Team Lead
+2| Ayush Kumar| S26CSEU1838| 52| Team Member
 
 ---
 
